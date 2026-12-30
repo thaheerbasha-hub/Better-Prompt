@@ -1,0 +1,10 @@
+# Local API keys — never commit these
+config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
